@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Планировщик</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <h1>Планировщик</h1>
+
+    <!-- управление неделей -->
+    <div class="week-controls">
+        <button onclick="changeWeek(-1)">←</button>
+        <span id="weekLabel"></span>
+        <button onclick="changeWeek(1)">→</button>
+    </div>
+
+    <!-- календарь -->
+    <div id="calendar"></div>
+
+</div>
+
+<!-- МОДАЛКА -->
+<div id="taskModal" class="modal hidden">
+    <div class="modal-content">
+
+        <div class="close-btn" onclick="closeModal()">✕</div>
+
+        <h3>Новая задача</h3>
+
+        <input id="taskTitle" placeholder="Название">
+        <input id="taskTime" type="time">
+
+        <div class="color-picker">
+            <div class="color" data-color="#f4a261" style="background:#f4a261"></div>
+            <div class="color" data-color="#e76f51" style="background:#e76f51"></div>
+            <div class="color" data-color="#2a9d8f" style="background:#2a9d8f"></div>
+            <div class="color" data-color="#e9c46a" style="background:#e9c46a"></div>
+            <div class="color" data-color="#a8dadc" style="background:#a8dadc"></div>
+            <div class="color" data-color="#d2b48c" style="background:#d2b48c"></div>
+        </div>
+
+        <button onclick="saveTask()">Сохранить</button>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
